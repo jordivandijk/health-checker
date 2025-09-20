@@ -17,8 +17,9 @@ Tray menu:
 ![image](https://github.com/jordivandijk/health-checker/blob/main/Media/Screenshot%20from%20Screencast%20from%2020-09-25%2011%3A50%3A30.webm.png)
 
 ## main window
-![image](https://github.com/jordivandijk/health-checker/blob/main/Media/Screenshot%20from%202025-09-20%2011-42-45.png)
 ![image](https://github.com/jordivandijk/health-checker/blob/main/Media/Screenshot%20from%202025-09-20%2011-47-10.png)
+![image](https://github.com/jordivandijk/health-checker/blob/main/Media/Screenshot%20from%202025-09-20%2011-42-45.png)
+
 
 ## Preferences
 ![image](https://github.com/jordivandijk/health-checker/blob/main/Media/Screenshot%20from%202025-09-20%2011-42-50.png)
